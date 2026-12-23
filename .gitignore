@@ -4,3 +4,5 @@ __pycache__/
 .env
 Fake.csv
 True.csv
+data/
+.streamlit/secrets.toml
